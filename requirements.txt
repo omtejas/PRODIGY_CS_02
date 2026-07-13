@@ -1,0 +1,7 @@
+Flask>=2.2.0
+pywebview>=4.0.0
+Pillow>=9.0.0
+numpy>=1.20.0
+PyQt6>=6.1.0
+PyQt6-WebEngine>=6.1.0
+qtpy>=2.0.0
